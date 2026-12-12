@@ -10,11 +10,11 @@
       "url": "https://play.google.com/store/apps/details?id=ru.debia.spidersolitaire"
     },
     "rustore": {
-      "packageName": "com.debia.rebusisto",
-      "bundleId": "com.debia.rebusisto",
-      "name": "100 Ребусов: загадки и слова",
-      "icon": "https://play-lh.googleusercontent.com/f4BHPeHNEN3pwrY5EwxskCEXiRmID9ZdNUfvnxIJ-BgWlPPmKASFx58YpTX3GHooRn37mXlDG9ou8VCdyLp7meA=s256",
-      "url": "https://www.rustore.ru/catalog/app/com.debia.rebusisto"
+      "packageName": "com.debia.sostavslova",
+      "bundleId": "com.debia.sostavslova",
+      "name": "Составь слово: слова из букв",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fb/98/0d/fb980dd8-52e0-12f0-405a-81de72f805ac/AppIcon-1x_U007emarketing-0-10-0-85-220-0.png/512x512bb.jpg",
+      "url": "https://www.rustore.ru/catalog/app/com.debia.sostavslova"
     },
     "appstore": {
       "packageName": "ru.debia.kubikblast",
