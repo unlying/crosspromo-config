@@ -2,21 +2,21 @@
   "schemaVersion": 1,
   "ttlSeconds": 21600,
   "stores": {
-    "googlePlay": {
+    "googleplay": {
       "packageName": "ru.debia.spidersolitaire",
       "bundleId": "ru.debia.spidersolitaire",
       "name": "Пасьянс Паук: 1, 2 и 4 масти",
       "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphasaD7oHyzh4O8mVmofhLPBqkluzUSLerHKgfoyHMn-4fpqQTttWGLAQ5zGMTI4uSSgsoH2t6c6y5F5QLl9tfJUkTqnHOI=s256",
       "url": "https://play.google.com/store/apps/details?id=ru.debia.spidersolitaire"
     },
-    "ruStore": {
+    "rustore": {
       "packageName": "com.debia.rebusisto",
       "bundleId": "com.debia.rebusisto",
       "name": "100 Ребусов: загадки и слова",
       "icon": "https://play-lh.googleusercontent.com/f4BHPeHNEN3pwrY5EwxskCEXiRmID9ZdNUfvnxIJ-BgWlPPmKASFx58YpTX3GHooRn37mXlDG9ou8VCdyLp7meA=s256",
       "url": "https://www.rustore.ru/catalog/app/com.debia.rebusisto"
     },
-    "appStore": {
+    "appstore": {
       "packageName": "ru.debia.kubikblast",
       "bundleId": "ru.debia.kubikblast",
       "appStoreId": "6838064543",
@@ -24,7 +24,7 @@
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/68/6d/21/686d21f7-b5c8-050f-5be6-4b1ce92ab939/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg",
       "url": "https://apps.apple.com/app/id6838064543"
     },
-    "appGallery": {
+    "huawei": {
       "packageName": "com.debia.trueorfalse",
       "bundleId": "com.debia.trueorfalse",
       "appGalleryId": "119866695",
