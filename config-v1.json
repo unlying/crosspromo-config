@@ -25,12 +25,12 @@
       "url": "https://apps.apple.com/app/id6838064543"
     },
     "huawei": {
-      "packageName": "com.debia.trueorfalse",
-      "bundleId": "com.debia.trueorfalse",
-      "appGalleryId": "119866695",
-      "name": "Правда или ложь: викторина",
-      "icon": "https://play-lh.googleusercontent.com/PFXokARpyVQ7hZMfXIOO-cXn6N7SXoJfk-CtPNyln4euxCcp4kuV8rkkZeOZDtRpOu8c9SHmIBIOYXml5vnksA=s256",
-      "url": "https://appgallery.cloud.huawei.com/ag/n/app/C119866695"
+      "packageName": "com.debia.sostavslova",
+      "bundleId": "com.debia.sostavslova",
+      "appGalleryId": "112845371",
+      "name": "Составь слова",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fb/98/0d/fb980dd8-52e0-12f0-405a-81de72f805ac/AppIcon-1x_U007emarketing-0-10-0-85-220-0.png/512x512bb.jpg",
+      "url": "https://appgallery.cloud.huawei.com/ag/n/app/C112845371"
     }
   }
 }
